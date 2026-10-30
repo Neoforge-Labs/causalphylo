@@ -3,7 +3,7 @@
 > Identification over knowledge graphs, where not every edge has earned its arrow.
 
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://python.org)
-[![License](https://img.shields.io/badge/license-Non--Commercial-orange.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#licence)
 [![Docs](https://img.shields.io/badge/docs-causalphylo.neoforgelabs.tech-teal.svg)](https://causalphylo.neoforgelabs.tech/)
 
 **CausalPhylo** implements Pearl's backdoor criterion over
@@ -129,7 +129,9 @@ uv venv && uv pip install -e . --group dev
 
 ## Licence
 
-CausalPhylo Source Available License — non-commercial use permitted, commercial
-use requires a separate licence. See [LICENSE](LICENSE).
+Dual-licensed under either
+[MIT](https://github.com/Neoforge-Labs/causalphylo/blob/main/LICENSE-MIT) or
+[Apache-2.0](https://github.com/Neoforge-Labs/causalphylo/blob/main/LICENSE-APACHE),
+at your option.
 
 Copyright (c) 2026 Kelyn Paul Njeri, NeoForge Labs.
