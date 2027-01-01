@@ -7,8 +7,8 @@ name = "causalphylo"
 version = "0.1.0"
 description = "Pearl's backdoor criterion over knowledge graphs — separates edges that may carry a causal claim from those that only assert co-occurrence"
 readme = "README.md"
-license = "LicenseRef-CausalPhylo-NonCommercial"
-license-files = ["LICENSE"]
+license = "MIT OR Apache-2.0"
+license-files = ["LICENSE-MIT", "LICENSE-APACHE"]
 requires-python = ">=3.12"
 authors = [
     { name = "Kelyn Paul Njeri" },
@@ -63,7 +63,8 @@ include = [
     "mkdocs.yml",
     "README.md",
     "CHANGELOG.md",
-    "LICENSE",
+    "LICENSE-MIT",
+    "LICENSE-APACHE",
     "pyproject.toml",
 ]
 

@@ -7,6 +7,31 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- **Relicensed to MIT OR Apache-2.0, at the user's option.** 0.1.0 was
+  published under the CausalPhylo Source Available License, which permitted
+  non-commercial use only. A field-of-use restriction of that kind fails clause
+  6 of the Open Source Definition, so the package was not open-source software
+  and was ineligible for channels and venues that require an OSI-approved
+  licence — Bioconda among them, and the Journal of Open Source Software, where
+  the paper under `paper/` is aimed.
+
+  The restriction is lifted for the existing code as well as for what follows:
+  the copyright holder grants the dual terms for 0.1.0, so anyone who obtained
+  it under the old licence may rely on MIT or Apache-2.0 instead, and nothing
+  obliges them to keep to the narrower terms.
+
+  This is the arrangement [ligase](https://github.com/Neoforge-Labs/ligase)
+  already uses, so the two libraries now agree. NeoRx is unaffected and remains
+  source-available: a permissively licensed dependency places no obligation on
+  a more restrictive consumer.
+
+  The change is metadata and documentation only — no code, and the test suite
+  is unchanged at 36 passing. **It reaches PyPI users only on the next
+  release**, because the licence expression lives in the distribution metadata
+  and 0.1.0 cannot be re-uploaded.
+
 ## [0.1.0] — 2026-10-17
 
 First release as a standalone package.
